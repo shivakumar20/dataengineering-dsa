@@ -1,0 +1,17 @@
+# Purchased study material: personal use only, never publish
+Algonama*/
+*.pdf
+*:Zone.Identifier
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Editors, OS, local settings
+.vscode/
+.idea/
+.DS_Store
+.env
+.claude/settings.local.json

@@ -1,0 +1,16 @@
+[project]
+name = "dataengineering-dsa"
+version = "0.1.0"
+description = "Python and DSA practice for data engineering interviews"
+readme = "README.md"
+requires-python = ">=3.12"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["topics"]
+addopts = "-q --tb=short"
