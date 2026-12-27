@@ -22,10 +22,10 @@ How to submit: see [WORKFLOW.md](WORKFLOW.md#submit-it-online).
 |  | `is_armstrong` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [GFG](https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1) Easy | [ ] |
 |  | `have_opposite_signs` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [LeetCode 1822](https://leetcode.com/problems/sign-of-the-product-of-an-array/) Easy, similar | [ ] |
 |  | `largest_of_three` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [GFG](https://www.geeksforgeeks.org/problems/greatest-of-three-numbers2520/1) Basic | [ ] |
-|  | `count_digits` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [GFG](https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1) Easy | [ ] |
-|  | `sum_of_digits` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [GFG](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) Easy | [ ] |
-|  | `reverse_integer` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [LeetCode 7](https://leetcode.com/problems/reverse-integer/) Medium | [ ] |
-|  | `is_palindrome_number` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [LeetCode 9](https://leetcode.com/problems/palindrome-number/) Easy | [ ] |
+| ✅ | `count_digits` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [GFG](https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1) Easy | [ ] |
+| ✅ | `sum_of_digits` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [GFG](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) Easy | [ ] |
+| ✅ | `reverse_integer` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [LeetCode 7](https://leetcode.com/problems/reverse-integer/) Medium | [ ] |
+| ✅ | `is_palindrome_number` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [LeetCode 9](https://leetcode.com/problems/palindrome-number/) Easy | [ ] |
 |  | `count_digit` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [LeetCode 3895](https://leetcode.com/problems/count-digit-appearances/) Medium, similar | [ ] |
 |  | `fizz_buzz` in [sequences_and_math.py](topics/01_loops_and_conditions/sequences_and_math.py) | [LeetCode 412](https://leetcode.com/problems/fizz-buzz/) Easy | [ ] |
 |  | `even_numbers` in [sequences_and_math.py](topics/01_loops_and_conditions/sequences_and_math.py) | [LeetCode 1523](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) Easy, similar | [ ] |

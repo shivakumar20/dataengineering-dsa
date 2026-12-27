@@ -13,7 +13,19 @@ def count_digits(n):
     Target: O(digits)
     Online: https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1 (Easy)
     """
-    raise NotImplementedError
+    if n < 0:
+        x = n * -1
+    else:  
+        x = n
+    count = 0
+    while x != 0:
+        count = count + 1
+        x = x // 10
+
+    if count == 0:
+        return 1
+
+    return count
 
 
 def sum_of_digits(n):
@@ -25,7 +37,13 @@ def sum_of_digits(n):
     Target: O(digits)
     Online: https://www.geeksforgeeks.org/problems/sum-of-digits1742/1 (Easy)
     """
-    raise NotImplementedError
+    x = abs(n)
+    total = 0
+    while x != 0:
+        total  = total + (x % 10)
+        x = x // 10
+
+    return total
 
 
 def reverse_integer(n):
@@ -39,7 +57,23 @@ def reverse_integer(n):
     Online: https://leetcode.com/problems/reverse-integer/ (Medium)
         There: return 0 if the result does not fit in 32 bits.
     """
-    raise NotImplementedError
+    total = 0
+
+    x = abs(n)
+
+    if x == 0:
+        return 0
+
+    while x != 0:
+        total = (total * 10) + (x % 10)
+        x = x // 10
+    
+    total = int(total)
+
+    if n > 0:
+        return total
+    else:
+        return -total
 
 
 def is_palindrome_number(n):
@@ -51,7 +85,13 @@ def is_palindrome_number(n):
     Target: O(digits)
     Online: https://leetcode.com/problems/palindrome-number/ (Easy)
     """
-    raise NotImplementedError
+    if n < 0:
+        return False
+
+    text = str(n)
+    reversed_text = text[::-1]
+
+    return text == reversed_text
 
 
 def count_digit(n, digit):
