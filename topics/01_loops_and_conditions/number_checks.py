@@ -13,7 +13,17 @@ def is_prime(n):
     Target: O(sqrt n)
     Online: https://www.geeksforgeeks.org/problems/prime-number2314/1 (Easy)
     """
-    raise NotImplementedError
+    
+    if n < 2:
+        return False
+    
+
+    for i in range(2,n):
+        
+        if n%i == 0:
+            return False
+    
+    return True
 
 
 def is_leap_year(year):
@@ -26,7 +36,17 @@ def is_leap_year(year):
     Target: O(1)
     Online: https://www.geeksforgeeks.org/problems/leap-year0943/1 (Basic)
     """
-    raise NotImplementedError
+    if (year%4) == 0:
+        if(year%100) !=0:
+            return True
+        else:
+            # only century years get here: 1900, 2000, ...
+            if (year % 400) == 0:
+                return True
+            else:
+                return False
+    else:
+        return False
 
 
 def is_power_of_two(n):
@@ -39,7 +59,13 @@ def is_power_of_two(n):
     Target: O(1)
     Online: https://leetcode.com/problems/power-of-two/ (Easy)
     """
-    raise NotImplementedError
+    for i in range(0,n):
+        if (2 ** i) == n:
+            return True
+        elif (2 ** i) > n:
+            return False
+    
+    return False
 
 
 def is_perfect_square(n):

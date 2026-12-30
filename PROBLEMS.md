@@ -15,9 +15,9 @@ How to submit: see [WORKFLOW.md](WORKFLOW.md#submit-it-online).
 
 | Here | Problem | Online | Submitted |
 |---|---|---|---|
-|  | `is_prime` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [GFG](https://www.geeksforgeeks.org/problems/prime-number2314/1) Easy | [ ] |
-|  | `is_leap_year` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [GFG](https://www.geeksforgeeks.org/problems/leap-year0943/1) Basic | [ ] |
-|  | `is_power_of_two` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [LeetCode 231](https://leetcode.com/problems/power-of-two/) Easy | [ ] |
+| ✅ | `is_prime` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [GFG](https://www.geeksforgeeks.org/problems/prime-number2314/1) Easy | [ ] |
+| ✅ | `is_leap_year` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [GFG](https://www.geeksforgeeks.org/problems/leap-year0943/1) Basic | [ ] |
+| ✅ | `is_power_of_two` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [LeetCode 231](https://leetcode.com/problems/power-of-two/) Easy | [ ] |
 |  | `is_perfect_square` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [LeetCode 367](https://leetcode.com/problems/valid-perfect-square/) Easy | [ ] |
 |  | `is_armstrong` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [GFG](https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1) Easy | [ ] |
 |  | `have_opposite_signs` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [LeetCode 1822](https://leetcode.com/problems/sign-of-the-product-of-an-array/) Easy, similar | [ ] |

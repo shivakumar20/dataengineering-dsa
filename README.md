@@ -9,13 +9,13 @@ My hands-on preparation for data engineering interviews: Python fundamentals, th
 ## Progress
 
 <!-- progress:start -->
-**Total: 4 of 292 solved, 0 submitted online**
+**Total: 7 of 292 solved, 0 submitted online**
 
 ### Core track
 
 | Topic | Progress | Solved | Submitted online |
 | --- | --- | --- | --- |
-| 01. [Loops & Conditions](topics/01_loops_and_conditions/) | ██░░░░░░░░ | 4/20 | 0 |
+| 01. [Loops & Conditions](topics/01_loops_and_conditions/) | ███░░░░░░░ | 7/20 | 0 |
 | 02. [Strings](topics/02_strings/) | ░░░░░░░░░░ | 0/19 | 0 |
 | 03. [Lists](topics/03_lists/) | ░░░░░░░░░░ | 0/14 | 0 |
 | 04. [Dictionaries](topics/04_dictionaries/) | ░░░░░░░░░░ | 0/15 | 0 |
