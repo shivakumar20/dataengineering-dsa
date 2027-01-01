@@ -13,7 +13,13 @@ def reverse_string(s):
     Target: O(n)
     Online: https://www.geeksforgeeks.org/problems/reverse-a-string/1 (Basic)
     """
-    raise NotImplementedError
+    
+    x = list(s)
+    x = x[::-1]
+    x = ''.join(x)
+    
+    
+    return x
 
 
 def count_vowels(s):
@@ -26,7 +32,12 @@ def count_vowels(s):
     Similar online: https://leetcode.com/problems/determine-if-string-halves-are-alike/ (Easy)
         There: count the vowels in both halves of a word and compare.
     """
-    raise NotImplementedError
+    count = 0
+    for i in s:
+        if i in 'aeiouAEIOU':
+            count = count + 1
+    
+    return count
 
 
 def count_consonants(s):
@@ -39,7 +50,12 @@ def count_consonants(s):
     Similar online: https://www.geeksforgeeks.org/problems/consonants-and-vowels-check-java/1 (Easy)
         There: compare the two counts: return 1, 0 or -1.
     """
-    raise NotImplementedError
+    count = 0
+    for i in s:
+        if i.isalpha() and i not in 'aeiouAEIOU':
+            count = count + 1
+    
+    return count
 
 
 def mask_vowels(s):
@@ -52,7 +68,26 @@ def mask_vowels(s):
     Similar online: https://www.geeksforgeeks.org/problems/remove-vowels-from-string1446/1 (Basic)
         There: delete the vowels instead of masking them.
     """
-    raise NotImplementedError
+    
+    x = list(s)
+    
+    y = []
+    
+    for i in x:
+        if i.isalpha():
+            
+            if i in 'aeiouAEIOU':
+                y.append('*')
+                
+            else:
+                y.append(i)
+        
+        else:
+            y.append(i)
+    
+    y = ''.join(y)
+        
+    return y
 
 
 def remove_spaces(s):
@@ -64,20 +99,33 @@ def remove_spaces(s):
     Target: O(n)
     Online: https://www.geeksforgeeks.org/problems/remove-spaces0128/1 (Basic)
     """
-    raise NotImplementedError
+    y = []
+
+    for i in s:
+        if not i.isspace():
+            y.append(i)
+
+    return ''.join(y)
 
 
 def keep_alphanumeric(s):
     """Keep only letters and digits.
 
-    keep_alphanumeric('data@123#engineer!')  -> 'data123engineer'
+    keep_alphanumeric('data@123# engineer!')  -> 'data123engineer'
     keep_alphanumeric('@#$')  -> ''
 
     Target: O(n)
     Similar online: https://www.geeksforgeeks.org/problems/remove-all-characters-other-than-alphabets4923/1 (Basic)
         There: remove the digits too.
     """
-    raise NotImplementedError
+    y = []
+
+    for i in s:
+        
+        if i.isalnum():
+            y.append(i)
+        
+    return ''.join(y)
 
 
 def title_case(s):
@@ -91,7 +139,30 @@ def title_case(s):
     Similar online: https://leetcode.com/problems/capitalize-the-title/ (Easy)
         There: words of one or two letters stay lower case.
     """
-    raise NotImplementedError
+    x = list(s)
+
+    i = 0
+
+    while i < len(x):
+        j = i
+
+        # First character of the word
+        x[j] = x[j].upper()
+
+        i += 1
+
+        # Traverse the remaining characters
+        while i < len(x):
+
+            if x[i] == " ":
+                i += 1
+                break
+
+            else:
+                x[i] = x[i].lower()
+                i += 1
+
+    return "".join(x)
 
 
 def remove_duplicate_chars(s):

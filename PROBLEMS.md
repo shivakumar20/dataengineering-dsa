@@ -40,13 +40,13 @@ How to submit: see [WORKFLOW.md](WORKFLOW.md#submit-it-online).
 
 | Here | Problem | Online | Submitted |
 |---|---|---|---|
-|  | `reverse_string` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/reverse-a-string/1) Basic | [ ] |
-|  | `count_vowels` in [string_basics.py](topics/02_strings/string_basics.py) | [LeetCode 1704](https://leetcode.com/problems/determine-if-string-halves-are-alike/) Easy, similar | [ ] |
-|  | `count_consonants` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/consonants-and-vowels-check-java/1) Easy, similar | [ ] |
-|  | `mask_vowels` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/remove-vowels-from-string1446/1) Basic, similar | [ ] |
-|  | `remove_spaces` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/remove-spaces0128/1) Basic | [ ] |
-|  | `keep_alphanumeric` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/remove-all-characters-other-than-alphabets4923/1) Basic, similar | [ ] |
-|  | `title_case` in [string_basics.py](topics/02_strings/string_basics.py) | [LeetCode 2129](https://leetcode.com/problems/capitalize-the-title/) Easy, similar | [ ] |
+| ✅ | `reverse_string` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/reverse-a-string/1) Basic | [ ] |
+| ✅ | `count_vowels` in [string_basics.py](topics/02_strings/string_basics.py) | [LeetCode 1704](https://leetcode.com/problems/determine-if-string-halves-are-alike/) Easy, similar | [ ] |
+| ✅ | `count_consonants` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/consonants-and-vowels-check-java/1) Easy, similar | [ ] |
+| ✅ | `mask_vowels` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/remove-vowels-from-string1446/1) Basic, similar | [ ] |
+| ✅ | `remove_spaces` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/remove-spaces0128/1) Basic | [ ] |
+| ✅ | `keep_alphanumeric` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/remove-all-characters-other-than-alphabets4923/1) Basic, similar | [ ] |
+| ✅ | `title_case` in [string_basics.py](topics/02_strings/string_basics.py) | [LeetCode 2129](https://leetcode.com/problems/capitalize-the-title/) Easy, similar | [ ] |
 |  | `remove_duplicate_chars` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/remove-all-duplicates-from-a-given-string4321/1) Easy | [ ] |
 |  | `run_length_encode` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/run-length-encoding/1) Easy · [LeetCode 443](https://leetcode.com/problems/string-compression/) Medium, similar | [ ] |
 |  | `count_words` in [word_problems.py](topics/02_strings/word_problems.py) | [LeetCode 434](https://leetcode.com/problems/number-of-segments-in-a-string/) Easy | [ ] |
