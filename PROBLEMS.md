@@ -18,15 +18,15 @@ How to submit: see [WORKFLOW.md](WORKFLOW.md#submit-it-online).
 | ✅ | `is_prime` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [GFG](https://www.geeksforgeeks.org/problems/prime-number2314/1) Easy | [ ] |
 | ✅ | `is_leap_year` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [GFG](https://www.geeksforgeeks.org/problems/leap-year0943/1) Basic | [ ] |
 | ✅ | `is_power_of_two` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [LeetCode 231](https://leetcode.com/problems/power-of-two/) Easy | [ ] |
-|  | `is_perfect_square` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [LeetCode 367](https://leetcode.com/problems/valid-perfect-square/) Easy | [ ] |
-|  | `is_armstrong` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [GFG](https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1) Easy | [ ] |
-|  | `have_opposite_signs` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [LeetCode 1822](https://leetcode.com/problems/sign-of-the-product-of-an-array/) Easy, similar | [ ] |
-|  | `largest_of_three` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [GFG](https://www.geeksforgeeks.org/problems/greatest-of-three-numbers2520/1) Basic | [ ] |
+| ✅ | `is_perfect_square` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [LeetCode 367](https://leetcode.com/problems/valid-perfect-square/) Easy | [ ] |
+| ✅ | `is_armstrong` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [GFG](https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1) Easy | [ ] |
+| ✅ | `have_opposite_signs` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [LeetCode 1822](https://leetcode.com/problems/sign-of-the-product-of-an-array/) Easy, similar | [ ] |
+| ✅ | `largest_of_three` in [number_checks.py](topics/01_loops_and_conditions/number_checks.py) | [GFG](https://www.geeksforgeeks.org/problems/greatest-of-three-numbers2520/1) Basic | [ ] |
 | ✅ | `count_digits` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [GFG](https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1) Easy | [ ] |
 | ✅ | `sum_of_digits` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [GFG](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) Easy | [ ] |
 | ✅ | `reverse_integer` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [LeetCode 7](https://leetcode.com/problems/reverse-integer/) Medium | [ ] |
 | ✅ | `is_palindrome_number` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [LeetCode 9](https://leetcode.com/problems/palindrome-number/) Easy | [ ] |
-|  | `count_digit` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [LeetCode 3895](https://leetcode.com/problems/count-digit-appearances/) Medium, similar | [ ] |
+| ✅ | `count_digit` in [digit_problems.py](topics/01_loops_and_conditions/digit_problems.py) | [LeetCode 3895](https://leetcode.com/problems/count-digit-appearances/) Medium, similar | [ ] |
 |  | `fizz_buzz` in [sequences_and_math.py](topics/01_loops_and_conditions/sequences_and_math.py) | [LeetCode 412](https://leetcode.com/problems/fizz-buzz/) Easy | [ ] |
 |  | `even_numbers` in [sequences_and_math.py](topics/01_loops_and_conditions/sequences_and_math.py) | [LeetCode 1523](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) Easy, similar | [ ] |
 |  | `fibonacci` in [sequences_and_math.py](topics/01_loops_and_conditions/sequences_and_math.py) | [GFG](https://www.geeksforgeeks.org/problems/print-first-n-fibonacci-numbers1002/1) Basic · [LeetCode 509](https://leetcode.com/problems/fibonacci-number/) Easy, similar | [ ] |
@@ -47,8 +47,8 @@ How to submit: see [WORKFLOW.md](WORKFLOW.md#submit-it-online).
 | ✅ | `remove_spaces` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/remove-spaces0128/1) Basic | [ ] |
 | ✅ | `keep_alphanumeric` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/remove-all-characters-other-than-alphabets4923/1) Basic, similar | [ ] |
 | ✅ | `title_case` in [string_basics.py](topics/02_strings/string_basics.py) | [LeetCode 2129](https://leetcode.com/problems/capitalize-the-title/) Easy, similar | [ ] |
-|  | `remove_duplicate_chars` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/remove-all-duplicates-from-a-given-string4321/1) Easy | [ ] |
-|  | `run_length_encode` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/run-length-encoding/1) Easy · [LeetCode 443](https://leetcode.com/problems/string-compression/) Medium, similar | [ ] |
+| ✅ | `remove_duplicate_chars` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/remove-all-duplicates-from-a-given-string4321/1) Easy | [ ] |
+| ✅ | `run_length_encode` in [string_basics.py](topics/02_strings/string_basics.py) | [GFG](https://www.geeksforgeeks.org/problems/run-length-encoding/1) Easy · [LeetCode 443](https://leetcode.com/problems/string-compression/) Medium, similar | [ ] |
 |  | `count_words` in [word_problems.py](topics/02_strings/word_problems.py) | [LeetCode 434](https://leetcode.com/problems/number-of-segments-in-a-string/) Easy | [ ] |
 |  | `longest_word_length` in [word_problems.py](topics/02_strings/word_problems.py) | [GFG](https://www.geeksforgeeks.org/problems/display-longest-name0853/1) Basic, similar | [ ] |
 |  | `reverse_words` in [word_problems.py](topics/02_strings/word_problems.py) | [LeetCode 151](https://leetcode.com/problems/reverse-words-in-a-string/) Medium | [ ] |

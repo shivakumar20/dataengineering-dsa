@@ -78,7 +78,23 @@ def is_perfect_square(n):
     Target: O(log n)
     Online: https://leetcode.com/problems/valid-perfect-square/ (Easy)
     """
-    raise NotImplementedError
+    low = 0
+    high = n
+
+    while low <= high:
+        mid = (low + high) // 2
+
+        if (mid * mid) == n:
+            return True
+
+        elif (mid * mid) < n:
+            low = mid + 1
+
+        else:
+            high = mid - 1
+
+    
+    return False
 
 
 def is_armstrong(n):
@@ -91,7 +107,35 @@ def is_armstrong(n):
     Target: O(digits)
     Online: https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1 (Easy)
     """
-    raise NotImplementedError
+    
+    if 1 <= n <= 9:
+        return True
+    
+    j = n
+    
+    num_count = 0
+    
+    while j > 0:
+        j = j//10
+        num_count = num_count + 1
+    
+    ams = 0
+    
+    num = n
+    
+    while num > 0:
+        
+        x = num%10
+        
+        ams = ams + (x ** num_count)
+        
+        num = num //10
+    
+    if ams == n:
+        return True
+    
+    else:
+        return False 
 
 
 def have_opposite_signs(a, b):
@@ -104,7 +148,14 @@ def have_opposite_signs(a, b):
     Similar online: https://leetcode.com/problems/sign-of-the-product-of-an-array/ (Easy)
         There: find the sign of the product of a whole list.
     """
-    raise NotImplementedError
+    if (a*b) < 0:
+        
+        return True
+    
+    elif (a*b) == 0:
+        return False
+    
+    return False
 
 
 def largest_of_three(a, b, c):
@@ -116,4 +167,12 @@ def largest_of_three(a, b, c):
     Target: O(1)
     Online: https://www.geeksforgeeks.org/problems/greatest-of-three-numbers2520/1 (Basic)
     """
-    raise NotImplementedError
+    largest = a
+
+    if b > largest:
+        largest = b
+
+    if c > largest:
+        largest = c
+
+    return largest

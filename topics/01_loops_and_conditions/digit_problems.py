@@ -104,4 +104,17 @@ def count_digit(n, digit):
     Similar online: https://leetcode.com/problems/count-digit-appearances/ (Medium)
         There: count the digit in a whole list of numbers.
     """
-    raise NotImplementedError
+    x = abs(n)
+    
+    count = 0
+    
+    while x > 0:
+        
+        if (x%10) == digit:
+            count = count + 1
+        
+        x = x//10
+
+    if n == 0 and digit == 0:
+        count = 1
+    return count

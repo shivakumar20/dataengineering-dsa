@@ -165,6 +165,39 @@ def title_case(s):
     return "".join(x)
 
 
+# LeetCode version: https://leetcode.com/problems/capitalize-the-title/
+class Solution:
+    def capitalizeTitle(self, title: str) -> str:
+        x = list(title)
+        i = 0
+
+        while i < len(x):
+            j = i
+
+            # Traverse until the space
+            while i < len(x) and x[i] != " ":
+                i += 1
+
+            # Calculate word length
+            word_length = i - j
+
+            if word_length <= 2:
+                while j < i:
+                    x[j] = x[j].lower()
+                    j += 1
+            else:
+                x[j] = x[j].upper()
+                j += 1
+
+                while j < i:
+                    x[j] = x[j].lower()
+                    j += 1
+
+            i += 1
+
+        return "".join(x)
+
+
 def remove_duplicate_chars(s):
     """Keep only the first occurrence of each character, in order.
 
@@ -174,7 +207,16 @@ def remove_duplicate_chars(s):
     Target: O(n)
     Online: https://www.geeksforgeeks.org/problems/remove-all-duplicates-from-a-given-string4321/1 (Easy)
     """
-    raise NotImplementedError
+    x = set(s)
+    
+    y = []
+    
+    for i in s:
+        if i not in y:
+            y.append(i)
+    
+    y = ''.join(y)
+    return y
 
 
 def run_length_encode(s):
@@ -188,4 +230,31 @@ def run_length_encode(s):
     Also similar: https://leetcode.com/problems/string-compression/ (Medium)
         There: work in place, and leave out counts of 1.
     """
-    raise NotImplementedError
+    i = 0
+    x = ''
+    count = 0
+    while i <= (len(s) - 1):
+        
+        if i == (len(s) - 1):
+            if count == 0:
+                x = x + s[i] + "1"
+                i = i + 1
+            else:
+                x = x + s[i] + str((count + 1))
+                i = i + 1
+        
+        elif s[i] == s[i + 1]:
+            count = count + 1
+            i = i + 1
+        
+        else:
+            if count == 0:
+                x = x + s[i] + "1"
+                i = i + 1
+            else:
+                x = x + s[i] + str(count + 1)
+                count = 0
+                i = i + 1
+    
+    
+    return x
